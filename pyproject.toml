@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77,<81", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minvis"
+version = "0.1.0+hvstudio.1"
+description = "hvstudio integration package for MinVIS and Mask2Former video components"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "LicenseRef-NVIDIA-Source-Code-License-NC"
+license-files = [
+    "LICENSE",
+]
+dependencies = [
+    "numpy",
+    "Pillow",
+    "torch",
+    "torchvision",
+    "einops",
+    "scipy",
+    "tqdm",
+    "pycocotools",
+    "fvcore",
+    "detectron2==0.6.0+hvstudio.1",
+    "mask2former==0.1.0+hvstudio.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = [
+    "mask2former_video*",
+    "minvis*",
+]
+namespaces = false
