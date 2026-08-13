@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "minvis"
-version = "0.1.0+hvstudio.1"
+version = "0.1.0+hvstudio.2"
 description = "hvstudio integration package for MinVIS and Mask2Former video components"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -22,8 +22,8 @@ dependencies = [
     "tqdm",
     "pycocotools",
     "fvcore",
-    "detectron2==0.6.0+hvstudio.1",
-    "mask2former==0.1.0+hvstudio.1",
+    "detectron2==0.6.0+hvstudio.2",
+    "mask2former==0.1.0+hvstudio.2",
 ]
 
 [tool.setuptools.packages.find]
